@@ -1,0 +1,94 @@
+# ---------- Data ----------
+# Do not commit raw, intermediate, or analysis-ready data.
+data/
+*.dta
+*.csv
+*.tsv
+*.xlsx
+*.xls
+*.parquet
+*.feather
+*.zip
+*.rar
+*.7z
+*.tar
+*.tar.gz
+*.tgz
+
+# ---------- Stata ----------
+*.smcl
+*.log
+*.gph
+*.svg
+*.eps
+*.ster
+*.sterv01
+profile.do
+
+# ---------- LaTeX intermediates ----------
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.lof
+*.lot
+*.nav
+*.out
+*.snm
+*.synctex.gz
+*.toc
+*.bcf
+*.run.xml
+*.xdv
+*.dvi
+*.idx
+*.ind
+*.ilg
+*.glo
+*.gls
+*.glg
+*.acn
+*.acr
+*.alg
+*.ist
+*.thm
+
+# ---------- Outputs ----------
+out/
+output/
+log/
+logs/
+results/
+figures/
+tables/
+graphs/
+
+# ---------- R / Python (in case any are added later) ----------
+.Rhistory
+.Rapp.history
+.RData
+.Ruserdata
+.Rproj.user/
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# ---------- Editor / OS ----------
+.DS_Store
+Thumbs.db
+*~
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# ---------- Sensitive ----------
+*.env
+.env.*
+*credentials*
+*secret*
